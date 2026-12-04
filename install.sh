@@ -1,5 +1,11 @@
-#1 install arch base
+drive="/dev/sda"
 
+
+#1 install arch base
+echo "Which drive would you like to partition?\n"
+echo "$(lsblk)"
+read drive
+echo "How would you like to partition your drive?"
 #post arch installation
 echo "perform system update"
 sudo pacman -Syu --noconfirm
