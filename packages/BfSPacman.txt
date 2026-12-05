@@ -1,0 +1,4 @@
+#larger packages to be built from source for hardware optimization
+ffmpeg
+darktable
+gimp
