@@ -5,7 +5,8 @@ drive="/dev/sda"
 echo "Which drive would you like to install DARKTABLEos?\n"
 echo "$(lsblk -po NAME,SIZE,TYPE)"
 read $drive
-echo "How would you like to partition your drive?"
+echo "*WARNING!!!* This can completly wipe '$drive'. Are you sure you want to continue?"
+echo "How would you like to partition $drive?"
 #post arch installation
 echo "perform system update"
 sudo pacman -Syu --noconfirm
